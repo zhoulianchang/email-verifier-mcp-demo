@@ -1,0 +1,8 @@
+{
+  "searchStringsArray": ["email marketing agency", "cold email outreach agency"],
+  "locationQuery": "United States",
+  "maxCrawledPlacesPerSearch": 15,
+  "website": "withWebsite",
+  "skipClosedPlaces": true,
+  "scrapePlaceDetailPage": false
+}
